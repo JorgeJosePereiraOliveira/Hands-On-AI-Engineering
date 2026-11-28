@@ -43,7 +43,7 @@ numpy==2.2.6
 ollama==0.5.1
 packaging==24.2
 pandas==2.3.0
-pillow==11.2.1
+pillow==13.0.0
 propcache==0.3.2
 protobuf==6.31.1
 pyarrow==20.0.0
